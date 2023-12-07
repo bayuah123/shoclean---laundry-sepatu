@@ -4190,3 +4190,636 @@ DEBUG - 2023-12-06 23:21:21 --> No URI present. Default controller set.
 DEBUG - 2023-12-06 23:21:21 --> Global POST, GET and COOKIE data sanitized
 DEBUG - 2023-12-06 23:21:21 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
 DEBUG - 2023-12-06 23:21:21 --> Total execution time: 0.1102
+DEBUG - 2023-12-06 23:34:45 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:34:45 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:34:45 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:34:45 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:34:45 --> Total execution time: 0.0738
+DEBUG - 2023-12-06 23:34:45 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:34:45 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:34:45 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:34:45 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:34:45 --> Total execution time: 0.0780
+DEBUG - 2023-12-06 23:34:45 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:34:46 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:34:46 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:34:46 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:34:46 --> Total execution time: 0.2551
+DEBUG - 2023-12-06 23:51:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:51:32 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:51:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:51:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:51:32 --> Total execution time: 0.0975
+DEBUG - 2023-12-06 23:51:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:51:32 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:51:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:51:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:51:32 --> Total execution time: 0.1362
+DEBUG - 2023-12-06 23:51:33 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:51:33 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:51:33 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:51:33 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:51:33 --> Total execution time: 0.1030
+DEBUG - 2023-12-06 23:51:34 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:51:35 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:51:35 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:51:35 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:51:35 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:51:35 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:51:49 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:51:49 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:51:49 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:51:49 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:51:49 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:51:49 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:51:50 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:51:50 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:51:50 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:51:50 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:51:50 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:51:50 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:51:50 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:51:50 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:51:50 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:52:06 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:06 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:52:06 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:52:07 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:07 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:52:07 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:52:10 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:10 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:10 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:52:10 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:52:10 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:10 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:52:10 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:52:10 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:52:10 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:52:10 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:52:10 --> Total execution time: 0.2169
+DEBUG - 2023-12-06 23:52:12 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:12 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:52:12 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:52:12 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:52:12 --> Total execution time: 0.0900
+DEBUG - 2023-12-06 23:52:12 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:12 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:52:12 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:52:12 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:52:12 --> Total execution time: 0.1297
+DEBUG - 2023-12-06 23:52:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:52:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:52:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:14 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:52:14 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:52:20 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:20 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:52:20 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:52:20 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:52:20 --> Total execution time: 0.1517
+DEBUG - 2023-12-06 23:52:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:22 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:52:22 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:52:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:22 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:52:22 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:52:24 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:24 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:52:24 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:52:24 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:52:24 --> Total execution time: 0.0908
+DEBUG - 2023-12-06 23:52:47 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:47 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:52:47 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:52:47 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:52:47 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:52:47 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:53:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:53:25 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:53:25 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:53:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:53:25 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:53:25 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:53:35 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:53:35 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:53:35 --> 404 Page Not Found: Login/index
+DEBUG - 2023-12-06 23:53:44 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:53:44 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:53:45 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:53:45 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:53:45 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:53:45 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:53:58 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:53:58 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:53:58 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:53:58 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:53:58 --> Total execution time: 0.1100
+DEBUG - 2023-12-06 23:54:00 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:54:00 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:54:00 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:54:00 --> Total execution time: 0.0664
+DEBUG - 2023-12-06 23:54:09 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:54:09 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:54:09 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:54:09 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:54:09 --> Total execution time: 0.0841
+DEBUG - 2023-12-06 23:54:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:54:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:54:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:54:14 --> Total execution time: 0.1366
+DEBUG - 2023-12-06 23:54:27 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:54:27 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:54:27 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:54:27 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:54:27 --> Total execution time: 1.3368
+DEBUG - 2023-12-06 23:54:29 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:54:29 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:54:29 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:54:29 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:54:29 --> Global POST, GET and COOKIE data sanitized
+ERROR - 2023-12-06 23:54:29 --> 404 Page Not Found: User/index
+DEBUG - 2023-12-06 23:56:55 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:56:55 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:56:55 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:56:55 --> Total execution time: 0.0959
+DEBUG - 2023-12-06 23:57:27 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:57:27 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:57:27 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:57:27 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:57:27 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:57:27 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:57:27 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:57:27 --> Total execution time: 0.0668
+DEBUG - 2023-12-06 23:57:29 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:57:29 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:57:29 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:57:29 --> Total execution time: 0.1960
+DEBUG - 2023-12-06 23:58:04 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:04 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:04 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:04 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:04 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:04 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:04 --> Total execution time: 0.0549
+DEBUG - 2023-12-06 23:58:07 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:07 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:07 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:07 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:07 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:07 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:07 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:07 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:07 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:07 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:07 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:07 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:08 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:08 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:08 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:10 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:10 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:10 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:10 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:10 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:10 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:10 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:10 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:10 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:10 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:10 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:10 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:10 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:10 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:10 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:10 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:10 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:10 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:10 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:10 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:11 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:11 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:11 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:13 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:13 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:13 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:13 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:13 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:13 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:13 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:13 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:13 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:13 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:13 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:13 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:14 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:14 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:14 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:16 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:16 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:16 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:17 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:17 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:17 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:17 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:17 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:17 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:17 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:17 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:17 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:17 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:17 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:17 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:17 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:17 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:17 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:17 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:17 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:19 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:19 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:58:19 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:19 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:19 --> Total execution time: 0.0820
+DEBUG - 2023-12-06 23:58:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:22 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:22 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:22 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:22 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:22 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:22 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:22 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:22 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:22 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:22 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:22 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:22 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:22 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:22 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:22 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:22 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:22 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:22 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:23 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:23 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:23 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:25 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:25 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:25 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:25 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:25 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:25 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:25 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:25 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:25 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:25 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:25 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:25 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:26 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:26 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:26 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:26 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:26 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:26 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:26 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:26 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:26 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:26 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:26 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:26 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:26 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:26 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:26 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:26 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:26 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:26 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:26 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:26 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:26 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:26 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:26 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:26 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:26 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:26 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:26 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:26 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:31 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:31 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:33 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:33 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:33 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:33 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:33 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:33 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:33 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:33 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:33 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:33 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:33 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:33 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:33 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:33 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:33 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:33 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:33 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:33 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:33 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:33 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:33 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:35 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:58:35 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:58:35 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:58:35 --> Total execution time: 0.0854
+DEBUG - 2023-12-06 23:59:19 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:59:19 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:59:19 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:59:19 --> Total execution time: 0.0852
+DEBUG - 2023-12-06 23:59:19 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:59:20 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:59:20 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:59:20 --> Total execution time: 0.1414
+DEBUG - 2023-12-06 23:59:20 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:59:20 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:59:20 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:59:21 --> Total execution time: 0.9876
+DEBUG - 2023-12-06 23:59:21 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:59:21 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:59:21 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:59:21 --> Total execution time: 0.2740
+DEBUG - 2023-12-06 23:59:29 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:59:29 --> No URI present. Default controller set.
+DEBUG - 2023-12-06 23:59:29 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:59:29 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:59:29 --> Total execution time: 0.0871
+DEBUG - 2023-12-06 23:59:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:59:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:59:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:59:32 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:59:32 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:59:32 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.
+DEBUG - 2023-12-06 23:59:32 --> Total execution time: 0.0599
+DEBUG - 2023-12-06 23:59:59 --> UTF-8 Support Enabled
+DEBUG - 2023-12-06 23:59:59 --> Global POST, GET and COOKIE data sanitized
+DEBUG - 2023-12-06 23:59:59 --> Session: "sess_save_path" is empty; using "session.save_path" value from php.ini.

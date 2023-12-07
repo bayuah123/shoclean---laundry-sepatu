@@ -19,7 +19,7 @@ class Welcome extends CI_Controller{
     {
         //kondisi agar saat sudah login tidak bisa mengakses halaman login lewat url
         if ($this->session->userdata('email')) {
-            redirect('user');
+            redirect('dashboard');
         }
 
         //set rules login
@@ -61,16 +61,12 @@ class Welcome extends CI_Controller{
                         $data = [
                             'user_id' => $user['user_id'],
                             'email' => $user['email'],
-                            'role_id' => $user['role_id']
                         ];
                         $this->session->set_userdata($data);
-    
-                        // Redirect berdasarkan role_id
-                        if ($user['role_id'] == 1) {
-                            redirect('dashboard');
-                        } else {
-                            redirect('home'); 
-                        }
+                        $this->session->set_flashdata('message', '<div class="alert alert-success" role="alert">
+                        Success Login!
+                    </div>');
+                        redirect('dashboard');
                     } else {
                         // Password salah
                         $this->session->set_flashdata('message', '<div class="alert alert-danger" role="alert">
