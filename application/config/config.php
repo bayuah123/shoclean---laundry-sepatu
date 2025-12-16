@@ -1,6 +1,8 @@
 <?php
 defined('BASEPATH') OR exit('No direct script access allowed');
 
+$config['composer_autoload'] = FCPATH . 'vendor/autoload.php';
+
 /*
 |--------------------------------------------------------------------------
 | Base Site URL

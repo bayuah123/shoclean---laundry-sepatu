@@ -1,25 +1,10 @@
                 <!-- Begin Page Content -->
                 <div class="container-fluid">
-                    <?php
-                // echo '<pre>';
-
-                // print_r($user_posts);
-
-                //  foreach ($user_posts as $row) {
-                //      echo "Transaksi ID: " . $row->pengeluaran_id;
-                //      echo "<br>";
-                //      echo "Nama Pelanggan: " . $row->nama_karyawan;
-                //      echo "<br>";
-                //      echo "<br>";
-                //  }
-
-                // echo '</pre>';
-                // die();
-                ?>
                     <!-- DataTales Example -->
                     <div class="card shadow mb-4">
                         <div class="card-header py-3 d-flex justify-content-between">
                             <h4 class="my-auto font-weight-bold mb-0 ">Data Pengeluaran</h4>
+                            
                             <div class="d-flex">
                                 <a href="<?php echo base_url()?>pengeluaran/bayar_gaji" class="mr-2 btn btn-light border rounded-0 shadow-sm"><i
                                 class="fas fa-wallet fa-sm text-white-500"></i> Pay Employee Salaries</a>
@@ -32,8 +17,8 @@
                                 <table class="table table-bordered table-hover table-striped" id="dataTable" width="100%" cellspacing="0">
                                     <thead>
                                         <tr class="">
-                                            <th>#</th>
-                                            <th>ID. Pengeluaran</th>
+                                            <th>No</th>
+                                            <th>ID Pengeluaran</th>
                                             <th>Details</th>
                                             <th>Total</th>
                                             <th>Tanggal</th>
@@ -49,7 +34,11 @@
                                         ?>
                                         <tr>
                                             <th><?php echo $no++ ?></th>
-                                            <td><?php echo $pengeluaran->pengeluaran_id ?></td>
+                                            <td>     <?php if ($pengeluaran->tgl_pengeluaran == '0000-00-00') { ?>
+                                                    <span class="badge badge-danger">Not Finished Yet</span><br>
+                                                <?php } 
+                                                    echo $pengeluaran->pengeluaran_id;
+                                                ?>
                                             <td><?php echo $pengeluaran->detail ?></td>
                                             <td>Rp<?php echo $pengeluaran->total ?></td>
                                             <td><?php echo $pengeluaran->tgl_pengeluaran ?></td>
@@ -155,11 +144,10 @@
                             </button>
                         </div>
                         <form name="form_edit_matakuliah" action="<?php echo base_url().'pengeluaran/edit' ?>" method="post" class="user needs-validation mx-3 mb-4" novalidate>
-                            <div class="modal-body">                                 
-                                <div class="form-group d-none">
-                                    <label class="control-label ">Expenditure ID</label>
-                                    <input type="text"  class="form-control" name="pengeluaran_id" value="<?php echo $pengeluaran->pengeluaran_id ?>" required readonly>
-                                </div>
+                            <div class="modal-body">
+                            <div class="form-group">
+                                    <input type="hidden" class="form-control" placeholder="Cu ID" autofocus name="pengeluaran_id" required readonly value="<?php echo $kode ?>">
+                                </div>                                 
                                 <div class="form-group">
                                     <label class="control-label ">Detail</label>
                                     <input type="text"  class="form-control" placeholder='Expenditure Details' name="detail" value="<?php echo $pengeluaran->detail ?>" required>
@@ -208,6 +196,7 @@
                     </div>
                 </div>
             </div>
+        </div>
             <?php
                 $no++;
                 }

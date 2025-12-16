@@ -44,7 +44,7 @@
 
 	</style>
 </head><body>
-	<h5>LAUNDRY</h5>
+	<h5>Shoclean</h5>
 	<h1>Expenditure Data Report</h1>
 	<?php 
 		echo '<p>The expenditure is completed in the time range</p>';
@@ -52,13 +52,11 @@
 	?>
     <table>
 		<tr>
-			<th class="center" id="no">#</th>
-            <th class="center">Expenditure ID</th>
-            <th>Detail</th>
-            <th>Total</th>
-            <th>Expenditure Date</th>
-            <th class="center">Employee ID</th>
-            <th>Employee Name</th>
+		<th class="center" id="no">No</th>
+			<th>Detail</th>
+        	<th>Total</th>
+        	<th>Date</th>
+        	<th>Karyawan PJ</th>
 		</tr>
 		<?php
             $no = 1;
@@ -68,11 +66,9 @@
         ?>
         <tr>
             <th class="center"><?php echo $no++ ?></th>
-            <td class="center"><?php echo $pengeluaran->pengeluaran_id ?></td>
             <td><?php echo $pengeluaran->detail ?></td>
             <td>$<?php echo $pengeluaran->total ?></td>
             <td><?php echo $pengeluaran->tgl_pengeluaran ?></td>
-            <td class="center"><?php echo $pengeluaran->karyawan_id ?></td>
             <td><?php echo $pengeluaran->nama_karyawan ?></td>
 		</tr>
 		<?php 

@@ -10,7 +10,7 @@ class Welcome extends CI_Controller{
 	}
 	
 	function index() {
-		$this->load->view('header');
+		$this->load->view('header');  
 		$this->load->view('home');
 		$this->load->view('source');
 	}
@@ -39,7 +39,7 @@ class Welcome extends CI_Controller{
         }
     }
 
-    private function _login()
+      private function _login()
     {
         $email = $this->input->post('email');
         $password = $this->input->post('password');
@@ -61,6 +61,7 @@ class Welcome extends CI_Controller{
                         $data = [
                             'user_id' => $user['user_id'],
                             'email' => $user['email'],
+                            'role_id' => $user['role_id']
                         ];
                         $this->session->set_userdata($data);
                         $this->session->set_flashdata('message', '<div class="alert alert-success" role="alert">
@@ -79,7 +80,7 @@ class Welcome extends CI_Controller{
                     $this->session->set_flashdata('message', '<div class="alert alert-danger" role="alert">
                         Your account has expired. Please Subscribe.
                     </div>');
-                    redirect('form_login');
+                    redirect('subcribe');
                 }
             } else {
                 // User belum aktif
@@ -102,52 +103,49 @@ class Welcome extends CI_Controller{
     {
         //set rules registration
         $this->form_validation->set_rules('namauser', 'Namauser', 'required|trim', [
-            //kondisi jika required tidak terpenuhi maka menampilkan pesan
             'required' => 'Nama Wajib di isi'
         ]);
+        $this->form_validation->set_rules('alamat', 'Alamat', 'required|trim', [        
+            'required' => 'Alamat Wajib di isi'
+        ]);
+        $this->form_validation->set_rules('notel', 'Notel', 'required|trim', [ 
+            'required' => 'No Telephone Wajib di isi'
+        ]);
         $this->form_validation->set_rules('email', 'Email', 'required|trim|valid_email|is_unique[user.email]', [
-            'is_unique' => 'This email has already registered!'
-        ]); //is_unique[nama tabel database.nama kolom database]
+            'is_unique' => 'Email belum terregistrasi!'
+        ]);
         $this->form_validation->set_rules('password1', 'Password', 'required|trim|min_length[3]|matches[password2]', [
             'required' => 'Password Wajib di isi',
             'matches' => 'Password dont match!',
             'min_length' => 'Password to short!'
         ]);
         $this->form_validation->set_rules('password2', 'Password', 'required|trim|matches[password1]');
-        
 
         //kondisi
         if ($this->form_validation->run() == false) {
-            //true atau kalo gagal
 			$this->load->view('header');
 			$this->load->view('register');
 			$this->load->view('source');
         } else {
-            //false atau kalo sukses
-            //cara menyiapkan data sebelum masuk ke database
             $data = [
                 'namauser' => htmlspecialchars($this->input->post('namauser', true)),
+                'alamat' => htmlspecialchars($this->input->post('alamat', true)),
+                'notel' => htmlspecialchars($this->input->post('notel', true)),
                 'email' => htmlspecialchars($this->input->post('email', true)),
                 'password' => password_hash($this->input->post('password1'), PASSWORD_DEFAULT),
-                //password_hash untuk mengenskripsi & PASSWORD_DEFAULT agar keamanannya dipilihkan oleh CI yang paling terbaik
-                'role_id' => 1, //defaultnya 2 karena setiap registrasi levelnya member
-                'is_active' => 1, //1 agar langsung active
+                'role_id' => 2, 
+                'is_active' => 1,
                 'date_created' => date( 'Y-m-d'),
                 'date_end' =>  date( 'Y-m-d', strtotime( '+1 month' ) )
             ];
-
-            //input ke database dengan form register
-            $this->db->insert('user', $data);
-            //user = nama tabel database  
-            //$data nama parameter yang menyiapkan data 
+            $this->db->insert('user', $data); 
             $this->session->set_flashdata('message', '<div class="alert alert-success" role="alert">
             Congratulation! your account has been created. Please login
           </div>');
-            //message nama untuk tempat menyimpan pesan
-            redirect('form_login'); //jika sudah berhasil di arah kan ke halaman awal
-
+            redirect('form_login'); 
         }
     }
+
 	function logout(){
 		$this->session->sess_destroy();
 		$this->load->view('header');

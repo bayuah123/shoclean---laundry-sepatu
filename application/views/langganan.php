@@ -1,94 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <!--=============== FAVICON ===============-->
-    <link rel="shortcut icon" href="assets/img/sepatu2.png" type="image/x-icon">
+    <!--========== BOX ICONS ==========-->
+    <link href='https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css' rel='stylesheet'>
 
-    <!--=============== BOXICONS ===============-->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <!--========== CSS ==========-->
+    <link rel="stylesheet" href="assets/css/styles3.css">
 
-    <!--=============== SWIPER CSS ===============-->
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+    <script type="text/javascript"
+            src="https://app.sandbox.midtrans.com/snap/snap.js"
+            data-client-key="SB-Mid-client-YIeoV_QmZDpZ1Mki"></script>
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.0/jquery.min.js"></script>
 
-    <!--=============== CSS ===============-->
-    <link rel="stylesheet" href="assets/css/styles2.css">
-    <!-- <link rel="stylesheet" href="assets/css/styles.css"> -->
-
-    <title>Berlangganan</title>
+    <title>Laundry Sepatu</title>
 </head>
 <body>
-    <!--==================== NEW ARRIVALS ====================-->
-        <section class="section new" id="new">
-            <h2 class="section__title">Coba Sekarang </h2>
-
-            <div class="new__container container">
-                <div class="swiper new-swiper">
-                    <div class="swiper-wrapper">
-
-
-                        <div class="new__content swiper">
-                            <div class="new__tag">PROMO</div>
-                            <img src="assets/img/new6-img.png" alt="" class="new__img">
-                            <h3 class="new__title">Pemula</h3>
-                            <span class="new__subtitle">Coba 1 Bulan</span>
-
-                            <div class="new__prices">
-                                <h2 class="new__price">Gratis</h2>
-                                <h3 class="new__discount">Rp 20.000</h3>
-                            </div>
-
-                            <div class="new__prices">
-                                <span class="new__subtitle">Unlimited Akun Admin</span>
-                            </div>
-
-                            <button class="button new__button">
-                                Langganan
-                            </button>
-                        </div>
-
-                        <div class="new__content swiper">
-                            
-                            <img src="assets/img/new1-img.png" alt="" class="new__img">
-                            <h3 class="new__title">Pro</h3>
-                            <span class="new__subtitle">Coba 6 Bulan</span>
-
-                            <div class="new__prices">
-                                <h3 class="new__price">Rp 50.000</h3>
-                            </div>
-                            <br>           
-                            <div class="new__prices">
-                                <p class="new__subtitle">Unlimited Akun Admin</p>
-                            </div>
-                            <div class="new__prices">
-                                <p class="new__subtitle">Mendapatkan Fitur Laporan</p>
-                            </div>
-                            <div class="new__prices">
-                                <p class="new__subtitle">Unlimited Akun </p>
-                            </div>
-                            <button class="button new__button">
-                                <i class='bx bx-cart-alt new__icon'></i>
-                            </button>
-                        </div>
-
-                    </div>
-                </div>
+    <?php $user_id = $this->session->userdata('user_id'); ?>
+    <!--========== SCROLL TOP ==========-->
+    <a href="#" class="scrolltop" id="scroll-top">
+        <i class='bx bx-up-arrow-alt scrolltop__icon'></i>
+    </a>
+    
+    <!--========== HEADER ==========-->
+    <header class="l-header" id="header">
+        <nav class="nav bd-container">
+            <a href="#" class="nav__logo">SHOELEAN</a>
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="<?= site_url('./') ?>" class="nav__link">Back -></a></li>
+                </ul>
             </div>
-        </section>
 
-        <a href="#" class="scrollup" id="scroll-up">
-            <i class='bx bx-up-arrow-alt scrollup__icon'></i>
-        </a>
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-grid-alt'></i>
+            </div>
+        </nav>
+    </header>
+    
+    <!--========== HOME ==========-->
+    <section class="home" id="home">
+        <div class="home__container bd-container bd-grid">
+            <div class="home__img">
+                <img src="assets/img/debit-card.png" alt="" class="about__img">
+            </div>
 
-        <!--=============== SCROLL REVEAL ===============-->
-        <script src="assets/js/scrollreveal.min.js"></script>
+            <div class="home__data">
+                <h1 class="home__title">Memasuki Tahap Pembayaran!</h1>
+                <p class="home__description">Anda tinggal satu langkah lagi untuk menyelesaikan pembelian Anda. Lakukan pembayaran sekarang ya ...
+                Terima kasih :3</p>
+                
+                <!-- Form tambahan untuk data pelanggan -->
+                <form id="payment-form" method="post" action="<?=site_url()?>/snap/finish">
+                    <div class="form-group">
+                    <!-- <input type="text" name="customer_id" value="<?= $this->session->userdata('user_id'); ?>" hidden> -->
 
-        <!--=============== SWIPER JS ===============-->
-        <script src="assets/js/swiper-bundle.min.js"></script>
+                        <label for="customer-name">Nama:</label>
+                        <input type="text" id="customer-name" name="customer_name" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-email">Email:</label>
+                        <input type="email" id="customer-email" name="customer_email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customer-phone">Nomor Telepon:</label>
+                        <input type="tel" id="customer-phone" name="customer_phone" class="form-control" required>
+                    </div>
+                    <input type="hidden" name="result_type" id="result-type" value="">
+                    <input type="hidden" name="result_data" id="result-data" value="">
+                    <button id="pay-button" class="button">Pay!</button>
+                </form>
 
-        <!--=============== MAIN JS ===============-->
-        <script src="assets/js/main.js"></script>
+            </div>   
+        </div>
+    </section>
+
+    <script type="text/javascript">
+        var user_id = <?php echo json_encode($user_id); ?>;
+    </script>
+
+    <script type="text/javascript">
+   $(document).ready(function() {
+    $('#pay-button').click(function(event) {
+        event.preventDefault();
+        $(this).attr("enable", "enable");
+
+        $.ajax({
+            url: '<?=site_url()?>/snap/token',
+            cache: false,
+            data: {
+                // customer_id: $('#customer_name').val(),
+                name: $('#customer-name').val(),
+                email: $('#customer-email').val(),
+                phone: $('#customer-phone').val()
+            },
+            success: function(data) {
+                snap.pay(data, {
+                    onSuccess: function(result) {
+                        console.log("USER ID:", user_id)
+                        $.ajax({
+                            url: '<?=site_url()?>/snap/updateUserRole',
+                            method: 'POST',
+                            data: {
+                                user_id: user_id, // ID pengguna yang ingin diupdate
+                            },
+                            success: function(response) {
+                                console.log("PINDAHH BANGSATT"); // Tampilkan pesan respons dari server (opsional)
+                                var responseData = JSON.parse(response);
+                                var redirectUrl = responseData.redirect_url;
+                                
+                                // Arahkan pengguna ke halaman lain
+                                window.location.href = redirectUrl;
+                            },
+                            error: function(xhr, status, error) {
+                                console.error(error); // Tampilkan pesan error jika terjadi kesalahan
+                                showNotification("Gagal memperbarui data pengguna.", false);
+                            }
+                        });
+                        showNotification("Pembayaran berhasil!", true);
+                    },
+                    onPending: function(result) {
+                        showNotification("Pembayaran sedang diproses. Harap tunggu.", true);
+                    },
+                    onError: function(result) {
+                        showNotification("Pembayaran gagal. Silakan coba lagi.", false);
+                    }
+                });
+            }
+        });
+    });
+
+    function showNotification(message, isSuccess) {
+        var notificationMessage = document.getElementById('notification-message');
+        notificationMessage.innerText = message;
+        var modal = document.getElementById('payment-notification');
+        modal.style.display = "block";
+
+        if (isSuccess) {
+            setTimeout(function() {
+                window.location.href = "<?= site_url('home'); ?>";
+            }, 3000); // Mengarahkan ke halaman home setelah 3 detik
+        }
+    }
+
+    // Untuk menutup modal
+    var span = document.getElementsByClassName("close")[0];
+    span.onclick = function() {
+        var modal = document.getElementById('payment-notification');
+        modal.style.display = "none";
+    }
+
+    window.onclick = function(event) {
+        var modal = document.getElementById('payment-notification');
+        if (event.target == modal) {
+            modal.style.display = "none";
+        }
+    }
+});
+
+    </script>
+
+    <a href="#" class="scrollup" id="scroll-up">
+        <i class='bx bx-up-arrow-alt scrollup__icon'></i>
+    </a>
+
+    <!--=============== SCROLL REVEAL ===============-->
+    <script src="assets/js/scrollreveal.min.js"></script>
+
+    <!--=============== SWIPER JS ===============-->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets/js/main.js"></script>
 </body>
 </html>

@@ -44,7 +44,6 @@
                                     <thead>
                                         <tr class="">
                                             <th>No.</th>
-                                            <th>ID. Karyawan</th>
                                             <th>Nama Karyawan</th>
                                             <th>Alamat</th>
                                             <th>Alamat</th>
@@ -60,7 +59,6 @@
                                         ?>
                                         <tr>
                                             <th><?php echo $no++ ?></th>
-                                            <td><?php echo $karyawan->karyawan_id ?></td>
                                             <td><?php echo $karyawan->nama_karyawan.' ' ?><sup>(<?php echo substr($karyawan->jeniskelamin, 0, 1) ?>)</sup></td>
                                             <td><?php echo $karyawan->alamat ?></td>
                                             <td><?php echo $karyawan->no_hp ?></td>

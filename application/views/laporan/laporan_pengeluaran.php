@@ -38,8 +38,7 @@
                                 <table class="table table-bordered table-striped" id="dataTable" width="100%" cellspacing="0">
                                     <thead>
                                         <tr class="">
-                                            <th>#</th>
-                                            <th>ID. Pengeluaran</th>
+                                            <th>No</th>
                                             <th>Detail</th>
                                             <th>Total</th>
                                             <th>Date</th>
@@ -49,11 +48,10 @@
                                     <tbody>
                                         <?php
                                             $no = 1;
-                                            foreach ($data_pengeluaran as $pengeluaran) {
+                                            foreach ($user_posts as $pengeluaran) {
                                         ?>
                                         <tr>
                                             <th><?php echo $no++ ?></th>
-                                            <td><?php echo $pengeluaran->pengeluaran_id ?></td>
                                             <td><?php echo $pengeluaran->detail ?></td>
                                             <td>$<?php echo $pengeluaran->total ?></td>
                                             <td><?php echo $pengeluaran->tgl_pengeluaran ?></td>

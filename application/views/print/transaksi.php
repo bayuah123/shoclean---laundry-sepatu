@@ -40,7 +40,7 @@
 
 	</style>
 </head><body>
-	<h5>LAUNDRY</h5>
+	<h5>Shoclean</h5>
 	<h1>Laporan Transaksi</h1>
 	<?php 
 		echo '<p>The transaction is completed in the time range</p>';
@@ -48,16 +48,14 @@
 	?>
     <table>
 		<tr>
-			<th class="center" id="no">#</th>
-            <th class="center">Transc. ID</th>
-            <th class="center">Customer ID</th>
-            <th>Customer's Name</th>
-            <th class="center">Employee ID</th>
-            <th>Employee Name</th>
-            <th>Weight</th>
+			<th class="center" id="no">No</th>
+            <th>Customer</th>
+            <th>Karyawan</th>
+            <th>Paket</th>
+            <th>Jumlah</th>
             <th>Total</th>
-            <th>Order Date</th>
-            <th>Finished Date</th>
+            <th>Order</th>
+            <th>Finished</th>
 		</tr>
 		<?php
             $no = 1;
@@ -72,7 +70,7 @@
             <td><?php echo $transaksi->nama_pelanggan ?></td>
             <td class="center"><?php echo $transaksi->karyawan_id ?></td>
             <td><?php echo $transaksi->nama_karyawan ?></td>
-            <td><?php echo $transaksi->berat ?></td>
+            <td><?php echo $transaksi->berat ?> Pasang</td>
             <td>$<?php echo $transaksi->total ?></td>
             <td><?php echo $transaksi->tgl_order ?></td>
             <td><?php if ($transaksi->tgl_selesai == '0000-00-00') { echo '-'; } else { echo $transaksi->tgl_selesai; } ?></td>

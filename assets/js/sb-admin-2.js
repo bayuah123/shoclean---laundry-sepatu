@@ -53,4 +53,28 @@
     e.preventDefault();
   });
 
+  $(document).ready(function() {
+      function updateStatus() {
+          $('tbody tr').each(function() {
+              var orderDate = new Date($(this).find('td:nth-child(8)').text());
+              var selesaiDate = new Date($(this).find('td:nth-child(9)').text());
+              var currentDate = new Date();
+              var statusCell = $(this).find('td:nth-child(10)');
+
+              if (currentDate >= selesaiDate) {
+                  statusCell.text('Selesai');
+              } else if (currentDate >= orderDate.setDate(orderDate.getDate() + 1)) {
+                  statusCell.text('Proses');
+              } else {
+                  statusCell.text('Antrian');
+              }
+          });
+      }
+
+      updateStatus();
+      setInterval(updateStatus, 86400000); // Update every 24 hours
+  });
+ 
+  
+
 })(jQuery); // End of use strict

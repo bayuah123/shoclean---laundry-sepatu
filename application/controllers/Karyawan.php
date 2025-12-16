@@ -27,8 +27,33 @@ class Karyawan extends CI_Controller {
 	{
 		$info['datatype'] = 'karyawan';
 		$info['operation'] = 'Input';
+
+		$user_id = $this->session->userdata('user_id');
+        $role_id = $this->session->userdata('role_id'); // Assuming role_id is stored in session
+
+        // Check daily input limit for role_id 2
+        if ($role_id == 2) {
+            $today = date('Y-m-d');
+            $session_key = 'daily_input_count_' . $today;
+
+            // Initialize the daily input count if it doesn't exist
+            if (!$this->session->userdata($session_key)) {
+                $this->session->set_userdata($session_key, 0);
+            }
+
+            $daily_input_count = $this->session->userdata($session_key);
+
+            if ($daily_input_count >= 10) {
+                $this->load->view('header');
+				$this->load->view('notifications/daily_limit_day', $info);
+                $this->load->view('source');
+                return;
+            }
+
+            // Increment the daily input count
+            $this->session->set_userdata($session_key, $daily_input_count + 1);
+        }
 		
-		$karyawan_id = $this->input->post('karyawan_id');
 		$nama_karyawan = $this->input->post('nama_karyawan');
 		$jeniskelamin = $this->input->post('jeniskelamin');
 		$alamat = $this->input->post('alamat');
@@ -36,7 +61,14 @@ class Karyawan extends CI_Controller {
 		$gaji_perbulan = $this->input->post('gaji_perbulan');
 		$tgl_bergabung = $this->input->post('tgl_bergabung');
 		$tgl_berhenti = $this->input->post('tgl_berhenti');
+		$karyawan_id = $this->input->post('karyawan_id');
 		$user_id = $this->session->userdata('user_id');
+
+		$karyawan_id = date('YmdHis');
+		$where = array(
+			'karyawan_id' => $karyawan_id
+		);
+		$records = $this->data_karyawan->get_records($where)->result();
 
 		$aktif = 1;
 
@@ -70,6 +102,8 @@ class Karyawan extends CI_Controller {
 
 	public function edit()
 	{
+
+		
 		$info['datatype'] = 'karyawan';
 		$info['operation'] = 'Ubah';
 		
@@ -81,14 +115,19 @@ class Karyawan extends CI_Controller {
 		$gaji_perbulan = $this->input->post('gaji_perbulan');
 		$tgl_bergabung = $this->input->post('tgl_bergabung');
 		$tgl_berhenti = $this->input->post('tgl_berhenti');
-
 		$aktif = 0;
+		$user_id = $this->session->userdata('user_id');
 
 		if ($tgl_berhenti == null) {
 			$aktif = 1;
 		}
 
 		$this->load->view('header');
+
+		$where = array(
+			'transaksi_id' => $karyawan_id,
+			'user_id' => $user_id // Tambahkan kondisi untuk memastikan transaksi yang diedit dimiliki oleh pengguna yang sedang masuk
+		);
 
 		$data = array(
 			'karyawan_id' => $karyawan_id,
@@ -99,7 +138,10 @@ class Karyawan extends CI_Controller {
 			'gaji_perbulan' => $gaji_perbulan,
 			'tgl_bergabung' => $tgl_bergabung,
 			'tgl_berhenti' => $tgl_berhenti,
-			'aktif' => $aktif
+			'aktif' => $aktif,
+			'user_id' => $user_id
+			
+			
 		);
 		$action = $this->data_karyawan->update_data($karyawan_id, $data,'karyawan');
 

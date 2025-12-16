@@ -1,19 +1,34 @@
-<div class="container">
 
+<div class="container">
+    <style>
+            body {
+                background: #f8f9fa;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                height: 100vh;
+                font-family: Arial, sans-serif;
+            }
+            .card {
+                border-radius: 1rem;
+                padding: 2rem;
+                width: 600px;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+                background-color: #f8f9fa;
+            }
+    </style>
     <!-- Outer Row -->
     <div class="row justify-content-center">
-
         <div class="col-7">
-
             <div class="card o-hidden border-0 shadow-lg my-5">
                 <div class="card-body p-0">
                     <!-- Nested Row within Card Body -->
                     <div class="row">
                         <div class="col-lg">
                             <div class="p-5">
-                                <div class="text-center py-3">
-                                    <h1 class="h4 text-gray-900 mb-4">Login Page</h1>
-                                    <img src="<?php echo base_url() ?>assets/img/sepatu2.png" class="w-1 px-1 rounded-circle mb-1" id="system-logo">
+                                <div class="py-3">
+                                    <h1 class="h2 text-gray-900 mb-4">Login Page</h1>
+                                    <p>Enter your information to login your account</p>
                                 </div>
                                 <?= $this->session->flashdata('message'); ?>
                                 <!-- message nama flashdata yang menampung pesan -->

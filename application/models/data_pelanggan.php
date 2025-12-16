@@ -3,6 +3,13 @@ defined('BASEPATH') OR exit('No direct script access allowed');
 
 class Data_pelanggan extends CI_Model {
 
+	public function countUserDailyInputs($user_id) {
+		$today = date('Y-m-d');
+		$this->db->where('user_id', $user_id);
+		$this->db->where('DATE(created_at)', $today);
+		return $this->db->count_all_results('pelanggan');
+	}
+
 	public function get_data() {
 		
 		return $this->db->get('pelanggan');

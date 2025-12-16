@@ -13,6 +13,11 @@ class Data_transaksi extends CI_Model {
 		return $this->db->get();
 	}
 
+	public function get_transaksi($transaksi_id) {
+        $query = $this->db->get_where('transaksi', array('transaksi_id' => $transaksi_id));
+        return $query->row();
+    }
+
 	public function getPostsByUser($user) {
         $this->db->where('user_id', $user);
         return $this->db->get('transaksi')->result();
@@ -89,4 +94,13 @@ class Data_transaksi extends CI_Model {
         $query = $this->db->get('transaksi');
         return $query->result_array();
     }
+
+
+    public function get_daily_input_count($user_id, $date) {
+        $this->db->where('user_id', $user_id);
+        $this->db->where('DATE(created_at)', $date); // Assuming you have a created_at timestamp column
+        $this->db->from('transaksi');
+        return $this->db->count_all_results();
+    }
+
 }

@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+Shoclean<!DOCTYPE html>
 <html><head>
     <title></title>
     <style>
@@ -44,7 +44,7 @@
 
 	</style>
 </head><body>
-	<h5>LAUNDRY</h5>
+	<h5>Shoclean</h5>
 	<h1>Transaction Data Report</h1>
 	<?php 
 		echo '<p>The transaction is completed in the time range</p>';
@@ -52,13 +52,11 @@
 	?>
     <table>
 		<tr>
-			<th class="center" id="no">#</th>
-            <th class="center">Expenditure ID</th>
-            <th>Detail</th>
-            <th>Total</th>
-            <th>Exp. Date</th>
-            <th class="center">Employee ID</th>
-            <th>Employee Name</th>
+			<th class="center" id="no">No</th>
+			<th>Detail</th>
+        	<th>Total</th>
+        	<th>Date</th>
+        	<th>Karyawan </th>
 		</tr>
 		<?php
             $no = 1;
@@ -68,7 +66,6 @@
         ?>
         <tr>
             <th class="center"><?php echo $no++ ?></th>
-            <td class="center"><?php echo $pengeluaran->pengeluaran_id ?></td>
             <td><?php echo $pengeluaran->detail ?></td>
             <td>$<?php echo $pengeluaran->total ?></td>
             <td><?php echo $pengeluaran->tgl_pengeluaran ?></td>
@@ -80,7 +77,7 @@
 		?>
 		<tr>
 			<td colspan="3"><b>Total Expenditure</b></td>
-			<td colspan="4"><b>$ <?php echo $total_pengeluaran ?></b></td>
+			<td colspan="4"><b>Rp <?php echo $total_pengeluaran ?></b></td>
 		</tr>
 	</table>
 	<p>Note: Year-month-day time format (yyyy-mm-dd)</p>

@@ -40,19 +40,18 @@
 
 	</style>
 </head><body>
-	<h5>LAUNDRY</h5>
+	<h5>Shoclean</h5>
+	
 	<h1>Customer Data Report</h1>
 	<?php if ($jeniskelamin != '') {
 		echo '<p>Gender: '.$jeniskelamin.'</p>';
 	} ?>
     <table>
 		<tr>
-			<th class="center" id="no">#</th>
-            <th class="center">ID</th>
-            <th>Customer's name</th>
-            <th>Gender</th>
-            <th>Address</th>
-            <th>Contact</th>
+			<th class="center" id="no">No</th>
+			<th>Nama Customer</th>
+            <th>Alamat</th>
+            <th>Kontak</th>
 		</tr>
 		<?php
             $no = 1;
@@ -60,7 +59,6 @@
         ?>
         <tr>
             <th class="center"><?php echo $no++ ?></th>
-            <td class="center"><?php echo $pelanggan->pelanggan_id ?></td>
             <td><?php echo $pelanggan->nama_pelanggan ?></td>
             <td><?php echo $pelanggan->jeniskelamin ?></td>
             <td><?php echo $pelanggan->alamat ?></td>

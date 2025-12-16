@@ -38,13 +38,9 @@
 
 	</style>
 </head><body>
-	<h4>LAUNDRY</h4>
+	<h4>Shoclean</h4>
 	<h1 class="line">Transaction Note</h1>
     <table>
-		<tr>
-            <td>Transc, No.</td>
-            <td class="right"><?php echo $data_transaksi[0]->transaksi_id ?></td>
-        </tr>
         <tr>
             <td>Employee</td>
             <td class="right"><?php echo $data_transaksi[0]->nama_karyawan ?></td>
@@ -59,11 +55,7 @@
         </tr>
         <tr>
             <td>Laundry Weight</td>
-            <td class="right"><?php echo $data_transaksi[0]->berat ?> KG</td>
-        </tr>
-        <tr class="line">
-            <td>Cost</td>
-            <td class="right">$ 3.85 Per KG</td>
+            <td class="right"><?php echo $data_transaksi[0]->berat ?> Pasang</td>
         </tr>
         <tr>
             <td><b>Total</b></td>

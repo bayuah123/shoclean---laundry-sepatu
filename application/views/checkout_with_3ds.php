@@ -45,9 +45,9 @@
 		Veritrans.url = "https://api.sandbox.veritrans.co.id/v2/token";
 		// TODO: Change with your client key.
 		Veritrans.client_key = "VT-client-tsQabcFjwuwUuN7a";
-		//Veritrans.client_key = "VT-client-h7ubdjqpcsLAQnjY";
+		Veritrans.client_key = "VT-client-h7ubdjqpcsLAQnjY";
 		
-		//Veritrans.client_key = "d4b273bc-201c-42ae-8a35-c9bf48c1152b";
+		Veritrans.client_key = "d4b273bc-201c-42ae-8a35-c9bf48c1152b";
 		var card = function(){
 			return { 	'card_number'		: $(".card-number").val(),
 						'card_exp_month'	: $(".card-expiry-month").val(),
@@ -74,13 +74,14 @@
 			} else {
 				// failed request token
 				console.log('Close Dialog - failed');
-				//closeDialog();
-				//$('#purchase').removeAttr('disabled');
-				// $('#message').show(FADE_DELAY);
-				// $('#message').text(response.status_message);
-				//alert(response.status_message);
+				closeDialog();
+				$('#purchase').removeAttr('disabled');
+				$('#message').show(FADE_DELAY);
+				$('#message').text(response.status_message);
+				alert(response.status_message);
 			}
 		}
+
 
 		function openDialog(url) {
 			$.fancybox.open({
@@ -100,7 +101,7 @@
 
 		$('.submit-button').click(function(event){
 			event.preventDefault();
-			//$(this).attr("disabled", "disabled"); 
+			$(this).attr("disabled", "disabled"); 
 			Veritrans.token(card, callback);
 			return false;
 		});

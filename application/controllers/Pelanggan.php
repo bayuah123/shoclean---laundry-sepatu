@@ -26,18 +26,47 @@ class Pelanggan extends CI_Controller {
 	{
 		$info['datatype'] = 'pelanggan';
 		$info['operation'] = 'Input';
-		
+	
+		$user_id = $this->session->userdata('user_id');
+        $role_id = $this->session->userdata('role_id'); // Assuming role_id is stored in session
+
+        // Check daily input limit for role_id 2
+        if ($role_id == 2) {
+            $today = date('Y-m-d');
+            $session_key = 'daily_input_count_' . $today;
+
+            // Initialize the daily input count if it doesn't exist
+            if (!$this->session->userdata($session_key)) {
+                $this->session->set_userdata($session_key, 0);
+            }
+
+            $daily_input_count = $this->session->userdata($session_key);
+
+            if ($daily_input_count >= 10) {
+                $this->load->view('header');
+				$this->load->view('notifications/daily_limit_day', $info);
+                $this->load->view('source');
+                return;
+            }
+
+            // Increment the daily input count
+            $this->session->set_userdata($session_key, $daily_input_count + 1);
+        }
+	
+		// Lanjutkan dengan proses tambah data seperti biasa
+		$this->load->view('header');
+	
+		// Mendapatkan data dari formulir
 		$pelanggan_id = $this->input->post('pelanggan_id');
 		$nama_pelanggan = $this->input->post('nama_pelanggan');
 		$jeniskelamin = $this->input->post('jeniskelamin');
 		$alamat = $this->input->post('alamat');
 		$no_hp = $this->input->post('no_hp');
-		$user_id = $this->session->userdata('user_id');
-
-		$this->load->view('header');
-
+	
+		// Memeriksa apakah data pelanggan sudah ada
 		$records = $this->data_pelanggan->get_records($pelanggan_id)->result();
 		if (count($records) == 0) {
+			// Jika data belum ada, tambahkan data baru
 			$data = array(
 				'pelanggan_id' => $pelanggan_id,
 				'nama_pelanggan' => $nama_pelanggan,
@@ -46,19 +75,24 @@ class Pelanggan extends CI_Controller {
 				'no_hp' => $no_hp,
 				'user_id' => $user_id,
 			);
-			$action = $this->data_pelanggan->insert_data($data,'pelanggan');
-			$this->load->view('notifications/insert_success', $info);	
+			$action = $this->data_pelanggan->insert_data($data, 'pelanggan');
+			$this->load->view('notifications/insert_success', $info);
 		} else {
+			// Jika data sudah ada, tampilkan pesan kegagalan
 			$this->load->view('notifications/insert_failed', $info);
 		}
-		$this->load->view('source');	
+	
+		$this->load->view('source');
 	}
+	
+	
+
 
 	public function edit()
 	{
 		$info['datatype'] = 'pelanggan';
 		$info['operation'] = 'Ubah';
-		
+
 		$pelanggan_id = $this->input->post('pelanggan_id');
 		$nama_pelanggan = $this->input->post('nama_pelanggan');
 		$jeniskelamin = $this->input->post('jeniskelamin');

@@ -7,8 +7,8 @@ class Dashboard extends CI_Controller {
 	function __construct(){
 		parent::__construct();
 		$this->session->userdata('user_id');
-
-		$this->load->model('data_karyawan');
+		$this->session->userdata('role_id');
+        $this->load->model('data_karyawan');
 		$this->load->model('data_pelanggan');
 		$this->load->model('data_transaksi');
 		$this->load->model('data_pengeluaran');
@@ -17,6 +17,7 @@ class Dashboard extends CI_Controller {
 	public function index()
 	{
 		$useri = $this->session->userdata('user_id');
+		$role_id = $this->session->userdata('role_id');
 		$user['email'] = $this->session->userdata('email');
 		$total_pendapatan = $this->data_transaksi->total_income_year();
 		$total_pengeluaran = $this->data_pengeluaran->total_spend_year();

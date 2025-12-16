@@ -29,6 +29,32 @@ class Pengeluaran extends CI_Controller {
 	{
 		$info['datatype'] = 'pengeluaran';
 		$info['operation'] = 'Input';
+
+		$user_id = $this->session->userdata('user_id');
+        $role_id = $this->session->userdata('role_id'); // Assuming role_id is stored in session
+
+        // Check daily input limit for role_id 2
+        if ($role_id == 2) {
+            $today = date('Y-m-d');
+            $session_key = 'daily_input_count_' . $today;
+
+            // Initialize the daily input count if it doesn't exist
+            if (!$this->session->userdata($session_key)) {
+                $this->session->set_userdata($session_key, 0);
+            }
+
+            $daily_input_count = $this->session->userdata($session_key);
+
+            if ($daily_input_count >= 10) {
+                $this->load->view('header');
+				$this->load->view('notifications/daily_limit_day', $info);
+                $this->load->view('source');
+                return;
+            }
+
+            // Increment the daily input count
+            $this->session->set_userdata($session_key, $daily_input_count + 1);
+        }
 		
 		$detail = $this->input->post('detail');
 		$total = $this->input->post('total');
@@ -76,6 +102,7 @@ class Pengeluaran extends CI_Controller {
 		$karyawan_id = 'K001'; //Bu Rindu
 
 		$pengeluaran_id = date('YmdHis');
+		$user_id = $this->session->userdata('user_id');
 
 		$this->load->view('header');
 
@@ -90,7 +117,8 @@ class Pengeluaran extends CI_Controller {
 				'detail' => $detail,
 				'total' => $total,
 				'tgl_pengeluaran' => $tgl_pengeluaran,
-				'karyawan_id' => $karyawan_id
+				'karyawan_id' => $karyawan_id,
+				'user_id' => $user_id
 				
 			);
 			$action = $this->data_pengeluaran->insert_data($data,'pengeluaran');
@@ -111,6 +139,7 @@ class Pengeluaran extends CI_Controller {
 		$total = $this->input->post('total');
 		$tgl_pengeluaran = $this->input->post('tgl_pengeluaran');
 		$karyawan_id = $this->input->post('karyawan_id');
+		$user_id = $this->session->userdata('user_id');
 
 		$this->load->view('header');
 
@@ -122,7 +151,8 @@ class Pengeluaran extends CI_Controller {
 			'detail' => $detail,
 			'total' => $total,
 			'tgl_pengeluaran' => $tgl_pengeluaran,
-			'karyawan_id' => $karyawan_id
+			'karyawan_id' => $karyawan_id,
+			'user_id' => $user_id
 		);
 		$action = $this->data_pengeluaran->update_data($where, $data,'pengeluaran');
 

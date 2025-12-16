@@ -65,6 +65,6 @@ class Data_pengeluaran extends CI_Model {
 	public function getPengeluaranByUserId($user_id) {
         $this->db->where('user_id', $user_id);
         $query = $this->db->get('pengeluaran');
-        return $query->result_array();
+        return $query->result();
     }
 }

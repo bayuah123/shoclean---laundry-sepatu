@@ -1,338 +1,379 @@
 <!DOCTYPE html>
 <html lang="en">
 
+<?php if($this->session->flashdata('notification')): ?>
+    <div class="alert <?= $this->session->flashdata('status') ?>">
+        <?= $this->session->flashdata('notification') ?>
+    </div>
+<?php endif; ?>
+
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>SHOCLEAN - LAUNDRY SEPATU</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
 
-    <!--=============== FAVICON ===============-->
-    <link rel="shortcut icon" href="assets/img/sepatu2.png" type="image/x-icon">
+  <!-- Favicons --> 
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
 
-    <!--=============== BOXICONS ===============-->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 
-    <!--=============== SWIPER CSS ===============-->
-    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
-    <!--=============== CSS ===============-->
-    <link rel="stylesheet" href="assets/css/styles2.css">
+  <!-- Main CSS File -->
+  <link href="assets\css\main.css" rel="stylesheet">
 
-    <title>Responsive Halloween Website</title>
+
 </head>
 
-<body>
-    <!--==================== HEADER ====================-->
-    <header class="header" id="header">
-        <nav class="nav container">
-            <a href="#" class="nav__logo">
-                <img src="assets/img/sepatu2.png" alt="" class="nav__logo-img">
-                SHOELEAN
-            </a>
-            <div class="nav__menu" id="nav-menu">
-                <ul class="nav__list">
-                    <li class="nav__item">
-                        <a href="#home" class="nav__link active-link">Home</a>
-                    </li>
 
-                    <li class="nav__item">
-                        <a href="#category" class="nav__link">Fitur </a>
-                    </li>
+<body class="index-page">
+  
 
-                    <li class="nav__item">
-                        <a href="#about" class="nav__link">About</a>
-                    </li>
+<?php include 'navbar.php'; ?>
 
-                    <li class="nav__item">
-                        <a href="<?= site_url('langganan') ?>" class="nav__link"> Langganan</a>
-                        
-                    </li>
+  <main class="main">
 
-                    <a href="<?= site_url('form_login') ?>" class="button button--ghost">Login</a>
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center">
+            <h1 data-aos="fade-up">Manajemen Laundry Sepatu yang Efisien dengan ShoClean</h1>
+            <p data-aos="fade-up" data-aos-delay="100">Kelola bisnis laundry sepatu Anda dengan mudah dan efisien bersama ShoClean. Pantau penjualan, atur pesanan, dan berikan layanan terbaik dari mana saja. ShoClean, mitra terbaik untuk kesuksesan bisnis Anda!</p>
+            <div class="d-flex flex-column flex-md-row" data-aos="fade-up" data-aos-delay="200">
+              <a  href="<?= site_url('form_login') ?>" class="btn-get-started">Mulai <i class="bi bi-arrow-right"></i></a>
+              <a href="https://www.youtube.com/watch?v=ZuL_u9EYyDY" class="glightbox btn-watch-video d-flex align-items-center justify-content-center ms-0 ms-md-4 mt-4 mt-md-0"><i class="bi bi-play-circle"></i><span>Tonton Video</span></a>
+            </div>
+          </div>
+          <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out">
+            <img  src="assets\img\chewing.png" class="img-fluid animated" alt="">
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up">
+        <div class="row gx-0">
+
+        <div class="col-lg-6 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="200">
+            <img src="assets\img\vector-illustration.png" class="img-fluid" alt="">
+          </div>
+
+          <div class="col-lg-6 d-flex flex-column justify-content-center" data-aos="fade-up" data-aos-delay="200">
+            <div class="content">
+              <h3>ShoClean</h3>
+              <h2>Tentang ShoClean</h2>
+              <p>
+              ShoClean adalah solusi manajemen bisnis laundry sepatu yang inovatif dan terdepan. Kami memahami bahwa menjalankan bisnis laundry sepatu memerlukan sistem yang efisien dan efektif untuk mengelola pesanan, memantau penjualan, dan memberikan layanan terbaik kepada pelanggan. Oleh karena itu, kami hadir untuk memberikan kemudahan dan keunggulan melalui teknologi yang canggih dan ramah pengguna.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /About Section -->
+
+
+    <!-- Values Section -->
+    <section id="values" class="values section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Nilai-Nilai Kami</h2>
+        <p>Apa yang Kami Hargai ?<br></p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="card">
+              <img src="assets/img/values-1.png" class="img-fluid" alt="">
+              <h3>Keunggulan dalam Pelayanan</h3>
+              <p>Kami berkomitmen untuk memberikan pelayanan terbaik kepada pelanggan kami dengan teknologi yang mutakhir dan layanan yang responsif.</p>
+            </div>
+          </div><!-- End Card Item -->
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="card">
+              <img src="assets/img/values-2.png" class="img-fluid" alt="">
+              <h3>Inovasi Berkelanjutan</h3>
+              <p>Kami terus berinovasi untuk menyediakan fitur-fitur terbaru yang dapat membantu bisnis laundry sepatu Anda tumbuh dan berkembang.</p>
+            </div>
+          </div><!-- End Card Item -->
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="card">
+              <img src="assets/img/values-3.png" class="img-fluid" alt="">
+              <h3>Kepercayaan dan Transparans</h3>
+              <p>Kepercayaan pelanggan adalah prioritas utama kami. Kami memastikan semua proses dan layanan kami transparan dan dapat dipercaya.</p>
+            </div>
+          </div><!-- End Card Item -->
+
+        </div>
+
+      </div>
+    <!-- Services Section -->
+    <section id="services" class="services section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Layanan</h2>
+        <p>Periksa Layanan Kami<br></p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item item-cyan position-relative">
+              <i class="bi bi-activity icon"></i>
+              <h3>Kemudahan Penggunaan</h3>
+              <p>Dengan antarmuka yang intuitif dan mudah digunakan, Shoclean dirancang untuk mempermudah proses manajemen laundry sepatu Anda.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item item-orange position-relative">
+              <i class="bi bi-broadcast icon"></i>
+              <h3>Manajemen Keuangan</h3>
+              <p>Memudahkan pemilik usaha dengan tampilan yang simple dan responsif baik saat anda gunakan pada mobile atau Dekstop</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item item-teal position-relative">
+              <i class="bi bi-easel icon"></i>
+              <h3>Laporan Penjualan</h3>
+              <p>Tidak perlu repot melakukan pembukuan transaksi secara manual, karena semua rangkuman laba, omset, dan pengeluaran telah tercatat dan tersimpan secara online</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item item-red position-relative">
+              <i class="bi bi-bounding-box-circles icon" ></i>
+              <h3>Dukungan Pelanggan 24/7</h3>
+              <p>Non et temporibus minus omnis sed dolor esse consequatur. Cupiditate sed error ea fuga sit provident adipisci neque.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item item-indigo position-relative">
+              <i class="bi bi-calendar4-week icon"></i>
+              <h3>Integrasi Mudah</h3>
+              <p>ShoClean dapat dengan mudah diintegrasikan dengan berbagai sistem yang sudah ada di tempat usaha Anda. Proses instalasi yang cepat dan dukungan teknis yang handal.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item item-pink position-relative">
+              <i class="bi bi-chat-square-text icon"></i>
+              <h3>Keamanan Data Terjamin</h3>
+              <p>ShoClean menjamin keamanan data transaksi dan informasi pelanggan Anda dengan sistem enkripsi terbaru. Data Anda akan tersimpan dengan aman dan terlindungi dari ancaman.</p>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Services Section -->
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Langganan</h2>
+        <p>Periksa Harga Terjangkau Kami<br></p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row gy-4">
+
+            
+            <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+              <div class="pricing-tem">
+                <h3 style="color: #20c997;">Paket Gratis</h3>
+                <div class="price"><sup>Rp</sup>0<span> / Bulan</span></div>
+                <div class="icon">
+                  <i class="bi bi-box" style="color: #20c997;"></i>
+                </div>
+                <ul>
+                  <li>Akses terbatas</li>
+                  <li>Input harian maksimal 50 transaksi</li>
+                  <li>NMasa aktif selama 1 bulan</li>
+                  <!-- <li class="na">Pharetra massa</li>
+                  <li class="na">Massa ultricies mi</li> -->
                 </ul>
+                <a href="#" class="btn-buy">Buy Now</a>
+              </div>
+            </div><!-- End Pricing Item -->
+          <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+            <div class="pricing-tem">
+              <span class="featured">PRO</span>
+              <h3 style="color: #0dcaf0;">Paket Starter</h3>
+              <div class="price"><sup>Rp</sup>200.000<span> /6 Bulan </span></div>
+              <div class="icon">
+                <i class="bi bi-send" style="color: #0dcaf0;"></i>
+              </div>
+              <ul>
+                <li>Akses penuh ke semua fitur</li>
+                <li>Tidak ada batasan input harian</li>
+                <li>Masa aktif selama 6 bulan</li>
+                <li>Pharetra massa</li>
+                <!-- <li class="na">Massa ultricies mi</li> -->
+              </ul>
+              <a   href="<?= site_url('Subcribe') ?>" class="btn-buy"><i class='bx bx-heart'></i>Buy Now</a>
+            </div>
+          </div><!-- End Pricing Item -->
 
-                <div class="nav__close" id="nav-close">
-                    <i class='bx bx-x'></i>
+        </div><!-- End pricing row -->
+
+      </div>
+
+    </section><!-- /Pricing Section -->
+
+          <!-- Faq Section --><!-- Faq Section -->
+    <section id="faq" class="faq section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>F.A.Q</h2>
+        <p>Frequently Asked Questions</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="row">
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+
+            <div class="faq-container">
+
+              <div class="faq-item faq-active">
+                <h3>Bagaimana cara memulai menggunakan ShoClean?</h3>
+                <div class="faq-content">
+                  <p>Untuk memulai menggunakan ShoClean, Anda dapat mendaftar akun melalui website kami dan memilih paket layanan yang sesuai dengan kebutuhan bisnis Anda. Setelah itu, Anda dapat langsung mengakses semua fitur dan mulai mengelola bisnis laundry sepatu Anda dengan ShoClean.</p>
                 </div>
+                <i class="faq-toggle bi bi-chevron-right">></i>
+              </div><!-- End Faq item-->
 
-                <img src="assets/img/nav-img.png" alt="" class="nav__img">
+              <div class="faq-item">
+                <h3>Bagaimana dengan masa aktif layanan ShoClean?</h3>
+                <div class="faq-content">
+                  <p>Paket premium ShoClean memiliki masa aktif layanan selama 6 bulan. Setelah itu, Anda dapat memperpanjang langganan Anda sesuai kebutuhan.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right">></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Apakah ShoClean aman digunakan?</h3>
+                <div class="faq-content">
+                  <p>Ya, ShoClean menggunakan sistem enkripsi terbaru untuk melindungi keamanan data transaksi dan informasi pelanggan Anda. Kami juga memiliki tim teknis yang siap membantu Anda jika mengalami masalah keamanan atau teknis lainnya.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right">></i>
+              </div><!-- End Faq item-->
+
             </div>
 
-            <div class="nav__toggle" id="nav-toggle">
-                <i class='bx bx-grid-alt'></i>
+          </div><!-- End Faq Column-->
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="faq-container">
+
+              <div class="faq-item">
+                <h3>Bagaimana cara membatalkan langganan ShoClean?</h3>
+                <div class="faq-content">
+                  <p>Untuk membatalkan langganan ShoClean, Anda dapat menghubungi tim dukungan pelanggan kami untuk proses pembatalan langganan yang mudah dan efisien.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-right">></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Apakah ShoClean dapat diakses dari perangkat mobile?</h3>
+                <div class="faq-content">
+                  <p>Ya, ShoClean dapat diakses dari perangkat mobile seperti smartphone atau tablet dengan antarmuka responsif yang memudahkan penggunaan di berbagai jenis perangkat.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-down">></i>
+              </div><!-- End Faq item-->
+
+              <div class="faq-item">
+                <h3>Bagaimana cara memperbarui informasi atau fitur pada ShoClean?</h3>
+                <div class="faq-content">
+                  <p>Untuk memperbarui informasi atau fitur pada ShoClean, Anda dapat menghubungi tim dukungan pelanggan kami untuk mendapatkan bantuan dan petunjuk lebih lanjut.</p>
+                </div>
+                <i class="faq-toggle bi bi-chevron-down">></i>
+              </div><!-- End Faq item-->
+
             </div>
 
-        </nav>
-    </header>
+          </div><!-- End Faq Column-->
 
-    <main class="main">
-        <!--==================== HOME ====================-->
-        <section class="home container" id="home">
-            <div class="swiper home-swiper">
-                <div class="swiper-wrapper">
-                    <!-- HOME SLIDER 1 -->
-                    <section class="swiper-slide">
-                        <div class="home__content grid">
-                            <div class="home__group">
-                                <img src="assets/img/sepatu2.png" alt="" class="home__img">
-                                <div class="home__indicator"></div>
+        </div>
 
-                                <div class="home__details-img">
-                                    <h4 class="home__details-title">Shoclean</h4>
-                                    <span class="home__details-subtitle">Laundry Sepatu</span>
-                                </div>
-                            </div>
+      </div>
 
-                            <div class="home__data">
-                                <h3 class="home__subtitle">#1 Top Kasir Laundry Sepatu</h3>
-                                <h2 class="home__title">ShoeLean</h2>
-                                <p class="home__description">Adalah Software Aplikasi Kasir Online untuk usaha laundy, bisa anda gunakan sebagai Gerai perorangan atau pun Mitra yang bisa anda Franchise kan.
-                                    Anda dapat menggunakan aplikasi Londrian dimanapun dan kapanpun dengan mudah dan yang pasti dapat memonitoring penjualan Anda.
-                                </p>
+      </section><!-- /Faq Section -->
+      <script>
+      // Select semua elemen dengan class 'faq-toggle'
+      const faqToggles = document.querySelectorAll('.faq-toggle');
 
-                                <div class="home__buttons">
-                                    <a href="#about" class="button">Selengkapnya</a>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
+      // Loop melalui setiap elemen dan tambahkan event listener untuk click
+      faqToggles.forEach(toggle => {
+        toggle.addEventListener('click', () => {
+          // Toggle class 'faq-active' pada parent elemen
+          toggle.parentNode.classList.toggle('faq-active');
 
-                    <!-- HOME SLIDER 2 -->
-                    <!-- <section class="swiper-slide">
-                            <div class="home__content grid">
-                                <div class="home__group">
-                                    <img src="assets/img/home2-img.png" alt="" class="home__img">
-                                    <div class="home__indicator"></div>
-    
-                                    <div class="home__details-img">
-                                        <h4 class="home__details-title">Adino & Grahami</h4>
-                                        <span class="home__details-subtitle">No words can describe them</span>
-                                    </div>
-                                </div>
-    
-                                <div class="home__data">
-                                    <h3 class="home__subtitle">#2 top Best duo</h3>
-                                    <h1 class="home__title">BRING BACK <br> MY COTTON <br> CANDY</h1>
-                                    <p class="home__description">Adino steals cotton candy from his brother and eats them all in one bite, 
-                                        a hungry beast. Grahami can no longer contain his anger towards Adino.
-                                    </p>
-
-                                    <div class="home__buttons">
-                                        <a href="#" class="button">Book Now</a>
-                                        <a href="#" class="button--link button--flex">Track Record <i class='bx bx-right-arrow-alt button__icon'></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                        </section> -->
-                </div>
-                <div class="swiper-pagination"></div>
-            </div>
-        </section>
-
-        <!--==================== CATEGORY ====================-->
-        <section class="section category" id="category">>
-            <h2 class="section__title">Fitur Utama <br> ShoeLean</h2>
-
-            <div class="category__container container grid">
-                <div class="category__data">
-                    <!-- <img src="assets/img/category1-img.png" alt="" class="category__img"> -->
-                    <h3 class="category__title">Tampilan</h3>
-                    <p class="category__description">Memudahkan pemilik usaha dengan tampilan yang simple dan responsif baik saat anda gunakan pada mobile atau Dekstop</p>
-                </div>
-
-                <div class="category__data">
-                    <!-- <img src="assets/img/laporan.png" alt="" class="category__img"> -->
-                    <h3 class="category__title">Laporan </h3>
-                    <p class="category__description">Tidak perlu repot melakukan pembukuan transaksi secara manual, karena semua rangkuman laba, omset, dan pengeluaran telah tercatat dan tersimpan secara online,</p>
-                </div>
-
-                <div class="category__data">
-                    <!-- <img src="assets/img/data-menagement.png" alt="" class="category__img"> -->
-                    <h3 class="category__title">Dashbord</h3>
-                    <p class="category__description">Fitur untuk menampilkan hasil penjualan lengkap dengan grafik pernjualan harian, bulanan dan tahunan</p>
-                </div>
-
-                <div class="category__data">
-                    <!-- <img src="assets/img/report.png" alt="" class="category__img"> -->
-                    <h3 class="category__title">Rekap Data</h3>
-                    <p class="category__description">Dilengkapi dengan fitur rekap data yang dapat anda unduh dengan format file pdf sebagai data offline anda</p>
-                </div>
-            </div>
-        </section>
-
-        <!--==================== ABOUT ====================-->
-        <section class="section about" id="about">
-            <div class="about__container container grid">
-                <div class="about__data">
-                    <h2 class="section__title about__title">About Shoclean</h2>
-                    <p class="about__description">Aplikasi laundry sepatu adalah software yang di khususkan bagi pengusaha laundry untuk membantu mengatur manajemen mulai dari : Transaksi laundry, record data pelanggan laundry,
-                        record data order laundry, cetak nota laundry,laporan keuangan dan keuntungan laundry, laporan pengeluaran laundry.`
-                    </p>
-                </div>
-
-                <img src="assets/img/about-img.png" alt="" class="about__img">
-            </div>
-        </section>
+          // Toggle ikon panah ke atas atau ke bawah sesuai dengan status 'faq-active'
+          toggle.classList.toggle('bi-chevron-down');
+          toggle.classList.toggle('bi-chevron-right');
+        });
+      });
+    </script>
 
 
-        <!--==================== DISCOUNT ====================-->
-        <section class="section discount">
-            <div class="discount__container container grid">
-                <div class="discount__data">
-                    <h2 class="discount__title">Disain Menarik</h2>
-                    <span> Aplikasi Shoeclean memiliki tampilan yang menarik dan kekinian.
-                        <br>Dimana dan kapanpun anda bisa melakukan cek laundry anda.</span>
-                </div>
+  </main>
 
-                <img src="assets/img/discount-img.png" alt="" class="discount__img">
-            </div>
-        </section>
+  <?php include 'bawah.php'; ?>
 
-        <!--==================== NEW ARRIVALS ====================-->
-        <section class="section new" id="new">
-            <h2 class="section__title">Coba Sekarang </h2>
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">^<i class="bi bi-arrow-up-short"></i></a>
 
-            <div class="new__container container">
-                <div class="swiper new-swiper">
-                    <div class="swiper-wrapper">
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 
-                        <div class="new__content swiper">
-                            <div class="new__tag">PROMO</div>
-                            <img src="assets/img/new6-img.png" alt="" class="new__img">
-                            <h3 class="new__title">Pemula</h3>
-                            <span class="new__subtitle">Coba 1 Bulan</span>
+  <!-- Main JS File -->
+  <script src="assets\js\main.js"></script>
 
-                            <div class="new__prices">
-                                <h2 class="new__price">Gratis</h2>
-                                <h3 class="new__discount">Rp 20.000</h3>
-                            </div>
-
-                            <div class="new__prices">
-                                <span class="new__subtitle">Unlimited Akun Admin</span>
-                            </div>
-
-                            <button class="button new__button">
-                                Langganan
-                            </button>
-                        </div>
-
-                        <div class="new__content swiper">
-                            
-                            <img src="assets/img/new1-img.png" alt="" class="new__img">
-                            <h3 class="new__title">Pro</h3>
-                            <span class="new__subtitle">Coba 6 Bulan</span>
-
-                            <div class="new__prices">
-                                <h3 class="new__price">Rp 50.000</h3>
-                            </div>
-                            <br>           
-                            <div class="new__prices">
-                                <p class="new__subtitle">Unlimited Akun Admin<br>
-                                Mendapatkan Fitur Laporan<br>Unlimited Input Data</p>
-                            </div>
-                            <button class="button new__button">
-                                Langganan
-                            </button>
-                        </div>
-
-
-
-
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!--==================== FOOTER ====================-->
-        <footer class="footer section">
-            <div class="footer__container container grid">
-                <div class="footer__content">
-                    <a href="#" class="footer__logo">
-                        <img src="assets/img/sepatu2.png" alt="" class="footer__logo-img">
-                        Shoclean
-                    </a>
-
-                    <p class="footer__description">Software Laundry Sepatu</p>
-
-                    <div class="footer__social">
-                        <a href="https://www.facebook.com/" target="_blank" class="footer__social-link">
-                            <i class='bx bxl-facebook'></i>
-                        </a>
-                        <a href="https://www.instagram.com/" target="_blank" class="footer__social-link">
-                            <i class='bx bxl-instagram-alt'></i>
-                        </a>
-                        <a href="https://twitter.com/" target="_blank" class="footer__social-link">
-                            <i class='bx bxl-twitter'></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="footer__content">
-                    <h3 class="footer__title">About</h3>
-
-                    <ul class="footer__links">
-                        <li>
-                            <a href="#" class="footer__link">Home</a>
-                        </li>
-                        <li>
-                            <a href="#category" class="footer__link">Fitur</a>
-                        </li>
-                        <li>
-                            <a href="#about" class="footer__link">About</a>
-                        </li>
-                        <li>
-                            <a href="#new" class="footer__link">Langganan</a>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="footer__content">
-                    <h3 class="footer__title">Our Services</h3>
-
-                    <ul class="footer__links">
-                        <li>
-                            <a href="#" class="footer__link">Pricing</a>
-                        </li>
-                        <li>
-                            <a href="#" class="footer__link">Discounts</a>
-                        </li>
-                        <li>
-                            <a href="#" class="footer__link">Shipping mode</a>
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="footer__content">
-                    <h3 class="footer__title">Our Company</h3>
-
-                    <ul class="footer__links">
-                        <li>
-                            <a href="#" class="footer__link">Blog</a>
-                        </li>
-                        <li>
-                            <a href="#" class="footer__link">About us</a>
-                        </li>
-                        <li>
-                            <a href="#" class="footer__link">Our mision</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-
-        </footer>
-
-        <!--=============== SCROLL UP ===============-->
-        <a href="#" class="scrollup" id="scroll-up">
-            <i class='bx bx-up-arrow-alt scrollup__icon'></i>
-        </a>
-
-        <!--=============== SCROLL REVEAL ===============-->
-        <script src="assets/js/scrollreveal.min.js"></script>
-
-        <!--=============== SWIPER JS ===============-->
-        <script src="assets/js/swiper-bundle.min.js"></script>
-
-        <!--=============== MAIN JS ===============-->
-        <script src="assets/js/main.js"></script>
 </body>
 
 </html>

@@ -40,21 +40,20 @@
 
 	</style>
 </head><body>
-	<h5>LAUNDRY</h5>
+	<h5>Shoclean</h5>	
 	<h1>Employee Data Report</h1>
 	<?php 
 		echo '<p>Active employees on time range</p>';
 		echo '<p>From: '.$dari.'<span>To: '.$sampai.'</span></p>';
 	?>
     <table>
-		<tr>
-			<th class="center" id="no">#</th>
-            <th class="center">ID</th>
-            <th>Employee Name</th>
-            <th>Gender</th>
-            <th>Address</th>
-            <th>Contact</th>
-            <th>Salary/month</th>
+	<tr>
+			<th class="center" id="no">No</th>
+			<th>No.</th>
+            <th>Nama Karyawan</th>
+        	<th>Alamat</th>
+            <th>Alamat</th>
+            <th>Gaji</th>
             <th>Join</th>
             <th>End</th>
 		</tr>
@@ -64,7 +63,6 @@
         ?>
         <tr>
             <th class="center"><?php echo $no++ ?></th>
-            <td class="center"><?php echo $karyawan->karyawan_id ?></td>
             <td><?php echo $karyawan->nama_karyawan ?></td>
             <td><?php echo $karyawan->jeniskelamin ?></td>
             <td><?php echo $karyawan->alamat ?></td>

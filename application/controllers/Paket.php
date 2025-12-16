@@ -26,6 +26,32 @@ class Paket extends CI_Controller {
 	{
 		$info['datatype'] = 'paket';
 		$info['operation'] = 'Input';
+
+		$user_id = $this->session->userdata('user_id');
+        $role_id = $this->session->userdata('role_id'); // Assuming role_id is stored in session
+
+        // Check daily input limit for role_id 2
+        if ($role_id == 2) {
+            $today = date('Y-m-d');
+            $session_key = 'daily_input_count_' . $today;
+
+            // Initialize the daily input count if it doesn't exist
+            if (!$this->session->userdata($session_key)) {
+                $this->session->set_userdata($session_key, 0);
+            }
+
+            $daily_input_count = $this->session->userdata($session_key);
+
+            if ($daily_input_count >= 5) {
+                $this->load->view('header');
+				$this->load->view('notifications/daily_limit_day', $info);
+                $this->load->view('source');
+                return;
+            }
+
+            // Increment the daily input count
+            $this->session->set_userdata($session_key, $daily_input_count + 1);
+        }
 		
 		$paket_id = $this->input->post('paket_id');
 		$nama_paket = $this->input->post('nama_paket');

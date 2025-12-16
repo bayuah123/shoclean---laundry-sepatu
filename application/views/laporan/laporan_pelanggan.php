@@ -38,20 +38,18 @@
                                     <thead>
                                         <tr class="">
                                             <th>No.</th>
-                                            <th>ID</th>
                                             <th>Nama Customer</th>
-                                            <th>alamat</th>
+                                            <th>Alamat</th>
                                             <th>Kontak</th>
                                         </tr>
                                     </thead>
                                     <tbody>
                                         <?php
                                             $no = 1;
-                                            foreach ($data_pelanggan as $pelanggan) {
+                                            foreach ($user_posts as $pelanggan) {
                                         ?>
                                         <tr>
                                             <th><?php echo $no++ ?></th>
-                                            <td><?php echo $pelanggan->pelanggan_id ?></td>
                                             <td><?php echo $pelanggan->nama_pelanggan.' ' ?><sup>(<?php echo substr($pelanggan->jeniskelamin, 0, 1) ?>)</sup></td>
                                             <td><?php echo $pelanggan->alamat ?></td>
                                             <td><?php echo $pelanggan->no_hp ?></td>

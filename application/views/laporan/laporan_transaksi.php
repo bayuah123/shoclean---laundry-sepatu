@@ -38,11 +38,11 @@
                                 <table class="table table-bordered table-striped" id="dataTable" width="100%" cellspacing="0">
                                     <thead>
                                         <tr class="">
-                                            <th>#</th>
-                                            <th>ID. Transaksi</th>
+                                            <th>No</th>
+                                            <th>Transc. ID</th>
                                             <th>Customer</th>
                                             <th>Karyawan</th>
-                                            <th>paket</th>
+                                            <th>Paket</th>
                                             <th>Jumlah</th>
                                             <th>Total</th>
                                             <th>Order</th>
@@ -52,11 +52,29 @@
                                     <tbody>
                                         <?php
                                             $no = 1;
-                                            foreach ($data_transaksi as $transaksi) {
+                                            $current_date = date('Y-m-d');
+                                            foreach ($user_posts as $transaksi) {
+                                                // Determine the status based on dates
+                                                if ($transaksi->tgl_selesai <= $current_date && $transaksi->tgl_selesai != '0000-00-00') {
+                                                    $status = '<span class="badge badge-success">Selesai</span>';
+                                                } else if ($transaksi->tgl_order <= date('Y-m-d', strtotime($current_date . ' - 1 day'))) {
+                                                    $status = '<span class="badge badge-warning">Proses</span>';
+                                                } else {
+                                                    $status = '<span class="badge badge-primary">Antrian</span>';
+                                                }
                                         ?>
                                         <tr>
                                             <th><?php echo $no++ ?></th>
-                                            <td><?php echo $transaksi->transaksi_id ?></td>
+                                            <td>
+                                            <span>
+                                            <?php if ($transaksi->tgl_selesai == '0000-00-00') { ?>
+                                                <span class="badge badge-danger">Not Finished Yet</span><br>
+                                            <?php } 
+                                                echo $transaksi->transaksi_id;
+                                            ?>
+                                            </span>
+                                            <span class="row px-3"><?php echo $status; ?></span>
+                                        </td>
                                             <td>
                                                 <span class="row px-3  text-xs"><?php echo $transaksi->pelanggan_id ?></span>
                                                 <span class="row px-3"><?php echo $transaksi->nama_pelanggan ?></span>

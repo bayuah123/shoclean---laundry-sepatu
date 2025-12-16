@@ -25,7 +25,10 @@
             </li>
 
             <!-- Divider -->
-            <!-- <hr class="sidebar-divider"> -->
+            <hr class="sidebar-divider">
+            <div class="sidebar-heading">
+                Master Data
+            </div>
 
             <li class="nav-item">
                 <a class="nav-link" href="<?php echo base_url()?>karyawan">
@@ -49,7 +52,10 @@
                     <span>Paket</span></a>
             </li>
 
-            <!-- <hr class="sidebar-divider"> -->
+            <hr class="sidebar-divider">
+            <div class="sidebar-heading">
+                
+            </div>
 
             <li class="nav-item">
                 <a class="nav-link" href="<?php echo base_url()?>transaksi">
@@ -58,6 +64,7 @@
             </li>
 
             <!-- <hr class="sidebar-divider"> -->
+            
 
             <li class="nav-item">
                 <a class="nav-link" href="<?php echo base_url()?>pengeluaran">
@@ -65,7 +72,7 @@
                     <span>Pengeluaran</span></a>
             </li>
 
-            <!-- <hr class="sidebar-divider"> -->
+            <hr class="sidebar-divider">
 
             <!-- Nav Item - Master Data Collapse Menu -->
             <!-- <li class="nav-item">
@@ -103,24 +110,17 @@
                     </div>
                 </div>
             </li>
-
-            <!-- Divider -->
-            <!-- <hr class="sidebar-divider"> -->
-
-            <!-- Nav Item - Data Mahasiswa -->
-            <li class="nav-item">
-                <a class="nav-link" href="#" data-toggle="modal" data-target="#logoutModal">
-                    <i class="fas fa-power-off icon-nav"></i>
-                    <span>Logout</span>
-                </a>
-            </li>
-
-            <!-- Divider -->
-            <!-- <hr class="sidebar-divider d-none d-md-block"> -->
+            <hr class="sidebar-divider">
 
             <!-- Sidebar Toggler (Sidebar) -->
             <div class="text-center d-none d-md-inline">
                 <button class="rounded-circle border-0" id="sidebarToggle"></button>
+            </div>
+
+            <div class="sidebar-card d-none d-lg-flex">
+                <img class="sidebar-card-illustration mb-2" src="assets\img\vip.png" alt="...">
+                <p class="text-center mb-2"><strong>Shoclean Pro</strong> is packed with premium features !</p>
+                <a class="btn btn-success btn-sm" href="subcribe">Upgrade to Pro!</a>
             </div>
 
         </ul>
@@ -143,13 +143,6 @@
                     <!-- Topbar Navbar -->
                     <ul class="navbar-nav mr-auto">
 
-                        <!-- Web Page Logo -->
-                        <li class="nav-item">
-                            <a class="nav-link" href="<?php echo base_url().'dashboard' ?>">
-                                <img class="logo"
-                                    src="<?php echo base_url().'assets/img/sepatu.jpg' ?>">
-                            </a>
-                        </li>
 
                         <div class="topbar-divider d-none d-sm-block"></div>
 
@@ -160,11 +153,37 @@
                             </a>
                         </li>
 
-                    </ul>
-                    <div class="font-weight-bold mr-4">
-                        Haii, <?php echo $email ?>!
-                    </div>
+                
+                        
 
+                        <div class="topbar-divider d-none d-sm-block"></div>
+
+                    </ul>
+                        <!-- Nav Item - User Information -->
+                        <div class="nav-item dropdown no-arrow">
+                            <a class="nav-link dropdown-toggle" href="#" id="userDropdown" role="button"
+                                data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                <span class="font-weight-bold mr-3 d-none d-lg-inline text-gray-800 small">ADMIN</span>
+                                <img class="img-profile rounded-circle"
+                                    src="assets\img\profile.png">
+                            </a>
+                            <!-- Dropdown - User Information -->
+                            <div class="dropdown-menu dropdown-menu-right shadow animated--grow-in"
+                                aria-labelledby="userDropdown">
+                                <a class="dropdown-item" href="profile">
+                                    <i class="fas fa-user fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Profile
+                                </a>
+                                <div class="dropdown-divider"></div>
+                              
+                                <a class="dropdown-item" href="#" data-toggle="modal" data-target="#logoutModal">
+                                    <i class="fas fa-sign-out-alt fa-sm fa-fw mr-2 text-gray-400"></i>
+                                    Logout
+                                </a>
+                            </div>
+                        </div>
+
+                    
                 </nav>
                 <!-- End of Topbar -->
 
